@@ -48,7 +48,4 @@ I'm always eager to learn more how to improve the accessibility for all users, s
 
 [![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jupiterdesphy/)
 
-<!-- ## Acknowledgements -->
-
-<!-- - useInterval() hook API by [Dan Abramov](https://overreacted.io/making-setinterval-declarative-with-react-hooks/). https://nokia-snake-jupiter-desphy.vercel.app/-->
 # lightningpdx
