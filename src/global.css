@@ -1,4 +1,4 @@
-@import url("https://fonts.cdnfonts.com/css/neue-haas-grotesk-text-std");
+/* @import url("https://fonts.cdnfonts.com/css/neue-haas-grotesk-text-std"); */
 @font-face {
   font-family: "Microgramma"; /* Choose a name for your font */
   src: local("Microgramma"), url("./fonts/microgrammanormal.ttf") format("truetype"); /* Adjust path and format */
@@ -17,8 +17,8 @@
   --soft-grey-background: rgb(242, 241, 241);
   --tan-background: #ebe7df;
   --background-dark: #1b1d21;
-  --microgramma: "Microgramma", "Neue Haas Grotesk Text Std", Helvetica, Arial, sans-serif;
-  --sans-serif: System-ui, Helvetica, "Neue Haas Grotesk Text Std", Arial, sans-serif;
+  --microgramma: "Microgramma", Helvetica, Arial, sans-serif;
+  --sans-serif: System-ui, Helvetica, Arial, sans-serif;
   --serif: Century, 'Times New Roman', Times, serif;
   --header-height: 7em;
 }

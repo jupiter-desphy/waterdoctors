@@ -1,7 +1,7 @@
 // import logo from './logo.svg';
 import './global.css';
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import { Landing, About, Contact, ReviewsPage } from './pages';
+import { Landing, About, Services, Contact, ReviewsPage } from './pages';
 import Navbar from './components/Navbar';
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
@@ -26,6 +26,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Landing />} />
         <Route path="/about" element={<About />} />
+        <Route path="/services" element={<Services />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/reviews" element={<ReviewsPage />} />
       </Routes>

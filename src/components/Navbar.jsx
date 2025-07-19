@@ -32,9 +32,9 @@ export default function Navbar() {
                             </NavLink>
                         </li>
                         <li>
-                            <a href='https://booksy.com/en-us/720068_tabor-barbershop_barber-shop_134776_portland' target='_blank' rel='noReferrer' >
-                                SERVICES
-                            </a>
+                            <NavLink to={"/services"} onClick={toggleNav}>
+                                SERVICES?
+                            </NavLink>
                         </li>
                         <li>
                             <NavLink to={"/reviews"} onClick={() => setShowLinks(false)}>

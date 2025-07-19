@@ -6,8 +6,8 @@ import Address from '../components/Address';
 import Services from '../components/Services';
 // import Marquee from '../components/Marquee';
 
-import desktopImage from '../images/detailed-car-porsche.jpeg';
-import mobileImage from '../images/detailed-truck-bed.jpeg';
+import desktopImage from '../images/detailed-car-porsche.webp';
+import mobileImage from '../images/detailed-truck-bed.webp';
 
 export const Landing = () => {
 
