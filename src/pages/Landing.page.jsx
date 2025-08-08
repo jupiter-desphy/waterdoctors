@@ -7,7 +7,7 @@ import Services from '../components/Services';
 // import Marquee from '../components/Marquee';
 
 import desktopImage from '../images/detailed-car-porsche.webp';
-import mobileImage from '../images/detailed-truck-bed.webp';
+import mobileImage from '../images/detailed-truck-400-602.webp';
 
 export const Landing = () => {
 

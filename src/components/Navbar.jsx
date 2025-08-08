@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { NavLink } from 'react-router-dom';
 import { Pivot as Hamburger } from 'hamburger-react'
-import logo from '../images/lightning-mobile-car-detailing.jpeg';
+import logo from '../images/lightning-mobile-car-detailing.webp';
 export default function Navbar() {
 
     const [showLinks, setShowLinks] = useState(false);
@@ -22,7 +22,7 @@ export default function Navbar() {
                             </NavLink>
                         </li>
                         <li className='shown'>
-                            <a href='https://booksy.com/en-us/720068_tabor-barbershop_barber-shop_134776_portland' target='_blank' rel='noReferrer' >
+                            <a href='https://app.urable.com/virtual-shop/r5YHiHasjLNKII6rIjAy' >
                                 BOOK
                             </a>
                         </li>
@@ -33,7 +33,7 @@ export default function Navbar() {
                         </li>
                         <li>
                             <NavLink to={"/services"} onClick={toggleNav}>
-                                SERVICES?
+                                SERVICES
                             </NavLink>
                         </li>
                         <li>
@@ -67,7 +67,7 @@ export default function Navbar() {
                 </button>
 
                 <div className='east-side'>
-                    <a href='https://booksy.com/en-us/720068_tabor-barbershop_barber-shop_134776_portland' id={'book'} target='_blank' rel='noReferrer' >
+                    <a href='https://app.urable.com/virtual-shop/r5YHiHasjLNKII6rIjAy' id={'book'} target='_blank' rel='noReferrer' >
                         <strong>BOOK <span className='hidden'>APPOINTMENT</span></strong>
                     </a>
                 </div>
