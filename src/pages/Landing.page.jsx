@@ -1,9 +1,9 @@
 import React from 'react';
 import Hours from '../components/Hours';
-import Address from '../components/Address';
+// import Address from '../components/Address';
 // import WhoWeAre from '../components/WhoWeAre';
 // import Reviews from '../components/Reviews';
-import Services from '../components/Services';
+// import Services from '../components/Services';
 // import Marquee from '../components/Marquee';
 
 import desktopImage from '../images/detailed-car-porsche.webp';
@@ -49,7 +49,7 @@ export const Landing = () => {
       <br />
       <WhoWeAre />
       <Reviews /> */}
-      <Services />
+      {/* <Services /> */}
     </>
   )
 }

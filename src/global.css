@@ -187,6 +187,7 @@ td {
   font-weight: 600;
   position: absolute;
   bottom: 14.3vh;
+  text-align: left;
   /* bottom: 14.3vh; */
   padding-left: 16vw;
   line-height: .9em;
