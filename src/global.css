@@ -403,8 +403,16 @@ cite {
 
 /* - - - - - - - - - - SERVICES MENU - - - - - - - - - - */
 
-.fit-store {
-  padding: 0 0 var(--header-height) 0;
+/* .fit-store { */
+  /* padding: 0 0 var(--header-height) 0; */
+  /* height: 0; */
+/* } */
+
+.category-row {
+  height: 0;
+}
+.center-child {
+  height: 0vh;
 }
 .services {
   text-align: center;

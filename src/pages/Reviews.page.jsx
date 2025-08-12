@@ -4,7 +4,7 @@ import Reviews from '../components/Reviews';
 export const ReviewsPage = () => {
   return (
     <div>
-      <Reviews />
+      {/* <Reviews /> */}
       <a href="https://maps.app.goo.gl/CAqz3bEmUTxqbtC27" target='_blank' id='text-dec-none' rel='noreferrer'>
       <div className="marquee-container caption">
         <i>  
