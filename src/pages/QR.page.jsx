@@ -1,0 +1,9 @@
+import React from 'react';
+
+export const QR = () => {
+  return (
+    <div className='fit-store'>
+            <iframe src="https://app.urable.com/virtual-shop/r5YHiHasjLNKII6rIjAy" title="Services" scrolling="no" frameborder="0" marginheight="100px" marginwidth="0px" height="800px" width="100%"></iframe>
+    </div>
+    )
+}
